@@ -7,6 +7,7 @@
     <a href="https://github.com/GeiserX/awesome-lint-extra/blob/main/LICENSE"><img src="https://img.shields.io/github/license/GeiserX/awesome-lint-extra?style=flat-square" alt="License"></a>
     <a href="https://github.com/GeiserX/awesome-lint-extra/releases/latest"><img src="https://img.shields.io/github/v/release/GeiserX/awesome-lint-extra?style=flat-square&label=release" alt="Release"></a>
     <a href="https://codecov.io/gh/GeiserX/awesome-lint-extra"><img src="https://img.shields.io/codecov/c/github/GeiserX/awesome-lint-extra?style=flat-square" alt="Coverage"></a>
+    <a href="https://owndata.club/projects/awesome-lists/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub"></a>
   </p>
 </div>
 
