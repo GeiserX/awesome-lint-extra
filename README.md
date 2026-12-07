@@ -58,11 +58,12 @@ The repo also ships `links-changed`, the PR link check the GeiserX awesome lists
 
 ## Support this project
 
-**Disclosure.** The referrals hub and [CashPilot](https://github.com/GeiserX/CashPilot) carry affiliate and referral links: if you sign up through them, the maintainer may earn a commission or a referral reward, at no extra cost to you.
+Some links below are referral links — using them supports this project at no extra cost to you.
 
-- Hosting discounts and the other offers are on the [referrals hub](https://geiserx.github.io/referrals/).
-- [CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
-- A star on [GitHub](https://github.com/GeiserX/awesome-lint-extra) helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+- Hosting and other offers: [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+- [CashPilot](https://github.com/GeiserX/CashPilot) runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
+
+A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 
